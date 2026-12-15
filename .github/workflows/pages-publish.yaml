@@ -1,3 +1,4 @@
+
 name: Deploy to GitHub Pages
 
 on:
@@ -29,6 +30,15 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+
+      - name: Minify HTML
+        run: |
+          npx --yes html-minifier-terser index.html \
+            --output index.min.html \
+            --collapse-whitespace \
+            --remove-comments
+
+          mv index.min.html index.html
 
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
