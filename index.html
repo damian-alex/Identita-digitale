@@ -75,6 +75,10 @@
       letter-spacing: -.03em
     }
 
+    .brand-accent {
+      color: var(--blue)
+    }
+
     .brand-mark {
       width: 36px;
       height: 36px;
@@ -176,6 +180,12 @@
     .btn-ghost {
       border: 1px solid #8ea9de;
       color: white;
+      background: transparent
+    }
+
+    .btn-outline {
+      border: 1px solid var(--line);
+      color: var(--ink);
       background: transparent
     }
 
@@ -294,6 +304,16 @@
     .lead {
       color: var(--muted);
       font-size: 1.06rem
+    }
+
+    .subhead {
+      margin: 34px 0 14px
+    }
+
+    .source-note {
+      color: var(--muted);
+      font-size: .92rem;
+      margin-top: 14px
     }
 
     .grid {
@@ -712,7 +732,7 @@
   <header class="topbar">
     <nav class="nav" aria-label="Navigazione principale">
       <a class="brand" href="#home"><span class="brand-mark">15+</span><span>Identità<span
-            style="color:var(--blue)">Digitale</span></span></a>
+            class="brand-accent">Digitale</span></span></a>
       <button type="button" class="menu-btn" id="menuBtn" aria-label="Apri il menu" aria-expanded="false">☰</button>
       <div class="navlinks" id="navlinks">
         <a href="#cos-e">Cos'è</a><a href="#strumenti">SPID, CIE e CNS</a><a href="#pro-contro">Vantaggi e rischi</a><a
@@ -785,7 +805,7 @@
           <p>La <strong>CIE</strong> è la tessera rilasciata dal Comune che sta sostituendo la vecchia carta cartacea: integra un microchip con i tuoi dati e le impronte digitali, e si può usare già a 15 anni con l'app CieID. Si affianca alla <strong>CNS</strong> (come la Tessera Sanitaria con chip).</p>
         </article>
       </div>
-      <h3 style="margin:34px 0 14px">I numeri dell'identità digitale in Italia (Osservatori.net · Intesa.net)</h3>
+      <h3 class="subhead">I numeri dell'identità digitale in Italia (Osservatori.net · Intesa.net)</h3>
       <div class="levels">
         <article class="level">
           <div class="num">42,6M</div>
@@ -808,7 +828,7 @@
           <p>Documenti già salvati nella sezione "Documenti su IO" verso il pieno sviluppo dell'IT Wallet pubblico (aprile 2026).</p>
         </article>
       </div>
-      <p class="lead" style="font-size:.92rem;margin-top:14px">Fonte dati: Osservatorio Digital Identity &amp; Wallet della School of Management del Politecnico di Milano (marzo-aprile 2026) e Intesa.net.</p>
+      <p class="source-note">Fonte dati: Osservatorio Digital Identity &amp; Wallet della School of Management del Politecnico di Milano (marzo-aprile 2026) e Intesa.net.</p>
     </section>
 
     <section class="section" id="pro-contro">
@@ -899,11 +919,11 @@
       <div class="quiz" id="quizBox">
         <div class="quiz-top"><span id="questionCount">Domanda 1 di 5</span><span id="scoreLive">Punteggio: 0</span>
         </div>
-        <div class="progress"><span id="progressBar" style="width: 0%;"></span></div>
+        <div class="progress"><span id="progressBar"></span></div>
         <h3 id="questionText">Quali sono gli strumenti ufficiali di identificazione per accedere ai servizi online in Italia secondo AGID?</h3>
         <div class="answers" id="answers"></div>
         <div class="quiz-feedback" id="feedback" aria-live="polite"></div>
-        <div class="quiz-controls"><button type="button" class="btn btn-ghost" style="color:var(--ink);border-color:var(--line)"
+        <div class="quiz-controls"><button type="button" class="btn btn-outline"
             id="restartBtn">Ricomincia</button><button type="button" class="btn btn-blue" id="nextBtn" disabled>Conferma
             risposta</button></div>
         <div id="finalResult" class="result" hidden></div>
