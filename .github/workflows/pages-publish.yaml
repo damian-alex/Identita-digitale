@@ -47,7 +47,7 @@ jobs:
                 --remove-comments \
                 --minify-css true \
                 --minify-js true
-              sed -i 's/ disabled=""/ disabled/g; s/ hidden=""/ hidden/g' "$file.min"
+              sed -i 's/disabled=""/disabled/g; s/hidden=""/hidden/g' "$file.min"
               mv "$file.min" "$file"
             done
 
