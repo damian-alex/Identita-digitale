@@ -1,11 +1,12 @@
+<!DOCTYPE html>
 <html lang="it">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Una guida semplice all'identità digitale: SPID, CIE, vantaggi, rischi e sicurezza online.">
-  <title>Identità digitale | La tua identità online</title>
+    content="Guida all'identità digitale pensata per quindicenni: SPID, CIE, CNS, IT Wallet, dati 2026, gestione degli accessi (IAM) e fonti ufficiali.">
+  <title>Identità digitale · Edizione 15+ | La tua chiave per i servizi online</title>
   <style>
     :root {
       --navy: #10233f;
@@ -271,7 +272,7 @@
     }
 
     .section-head {
-      max-width: 720px;
+      max-width: 760px;
       margin-bottom: 30px
     }
 
@@ -403,7 +404,7 @@
 
     .levels {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 14px
     }
 
@@ -415,19 +416,20 @@
     }
 
     .level .num {
-      font-size: 2rem;
+      font-size: 1.85rem;
       font-weight: 900;
       color: #9ebaff
     }
 
     .level h3 {
-      margin: 4px 0 8px
+      margin: 4px 0 8px;
+      font-size: 1.05rem
     }
 
     .level p {
       margin: 0;
       color: #d4def0;
-      font-size: .93rem
+      font-size: .9rem
     }
 
     .safety {
@@ -439,7 +441,7 @@
     .safety-list {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px 28px
+      gap: 14px 28px
     }
 
     .safety-item {
@@ -559,7 +561,7 @@
 
     .sources {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 12px
     }
 
@@ -605,6 +607,15 @@
       font-size: .83rem;
       color: #aebdd4;
       max-width: 650px
+    }
+
+    @media(max-width:900px) {
+      .levels {
+        grid-template-columns: repeat(2, 1fr)
+      }
+      .sources {
+        grid-template-columns: repeat(2, 1fr)
+      }
     }
 
     @media(max-width:800px) {
@@ -699,12 +710,12 @@
 <body>
   <header class="topbar">
     <nav class="nav" aria-label="Navigazione principale">
-      <a class="brand" href="#home"><span class="brand-mark">ID</span><span>Identità<span
+      <a class="brand" href="#home"><span class="brand-mark">15+</span><span>Identità<span
             style="color:var(--blue)">Digitale</span></span></a>
       <button class="menu-btn" id="menuBtn" aria-label="Apri il menu" aria-expanded="false">☰</button>
       <div class="navlinks" id="navlinks">
-        <a href="#cos-e">Cos'è</a><a href="#strumenti">SPID e CIE</a><a href="#pro-contro">Pro e contro</a><a
-          href="#sicurezza">Sicurezza</a><a href="#quiz">Quiz</a>
+        <a href="#cos-e">Cos'è</a><a href="#strumenti">SPID, CIE e CNS</a><a href="#pro-contro">Vantaggi e rischi</a><a
+          href="#sicurezza">Gestione & IAM</a><a href="#quiz">Quiz</a>
       </div>
     </nav>
   </header>
@@ -712,19 +723,17 @@
   <section class="hero" id="home">
     <div class="hero-inner">
       <div>
-        <div class="eyebrow">Educazione civica · TPSIT</div>
-        <h1>La tua identità.<br> anche online.</h1>
-        <p>Ogni giorno usiamo servizi digitali. Ma cosa significa dimostrare chi siamo in rete? Scopri come funzionano
-          SPID e CIE, quali opportunità offrono e come proteggerti.</p>
+        <div class="eyebrow">Guida per 15enni · Educazione civica & TPSIT</div>
+        <h1>Hai 15 anni:<br>questa è la tua chiave digitale.</h1>
+        <p>Un percorso pensato per chi ha 15 anni e vuole capire davvero come funzionano i servizi online, oltre i social. Scopri come l'identità digitale ti permette di identificarti in modo univoco e sicuro con la Pubblica Amministrazione e i privati, in Italia e in Europa.</p>
         <div class="actions"><a class="btn btn-primary" href="#cos-e">Inizia a esplorare ↓</a><a class="btn btn-ghost"
             href="#quiz">Fai il quiz</a></div>
       </div>
       <div class="hero-art" aria-label="Illustrazione stilizzata di una carta digitale">
         <div class="orbit">
-          <div class="id-card"><small>IDENTITÀ DIGITALE</small>
-            <div class="chip"></div><strong>La tua identità</strong><small>Accesso · Sicurezza · Servizi</small>
-          </div><span class="floating float-a">✓ Accesso verificato</span><span class="floating float-b">⌁ I tuoi dati
-            contano</span>
+          <div class="id-card"><small>PROFILO · TARGET 15 ANNI</small>
+            <div class="chip"></div><strong>Chiave Digitale</strong><small>SPID · CIE · CNS · IT Wallet</small>
+          </div><span class="floating float-a">✓ Identificazione univoca</span><span class="floating float-b">⌁ Dati 2026: 42,6M SPID</span>
         </div>
       </div>
     </div>
@@ -733,135 +742,117 @@
   <main>
     <section class="section" id="cos-e">
       <div class="section-head">
-        <div class="kicker">01 · Le basi</div>
+        <div class="kicker">01 · Le basi (AGID · Osservatori.net)</div>
         <h2>Che cos'è l'identità digitale?</h2>
-        <p class="lead">È l'insieme di informazioni e strumenti elettronici che permettono di riconoscere una persona e,
-          quando previsto, farle accedere in modo sicuro a un servizio online.</p>
+        <p class="lead">Secondo AGID (Agenzia per l'Italia Digitale), è lo strumento che ti permette di identificarti in modo univoco in rete per accedere ai servizi online della Pubblica Amministrazione (scuola, sanità, Comune) e dei privati aderenti.</p>
       </div>
       <div class="grid">
         <article class="card">
           <div class="icon">🪪</div>
-          <h3>Riconoscere chi sei</h3>
-          <p>Un sistema di identificazione digitale consente a un servizio di verificare la tua identità senza dover
-            andare fisicamente allo sportello.</p>
+          <h3>Identificazione univoca</h3>
+          <p>Garantisce che dietro uno schermo ci sia davvero tu e non qualcun altro, abilitando interazioni sicure e legalmente valide.</p>
         </article>
         <article class="card">
-          <div class="icon">🔐</div>
-          <h3>Autenticarti</h3>
-          <p>Per accedere usi credenziali o altri fattori di sicurezza. Il metodo richiesto dipende dal livello di
-            sicurezza previsto dal servizio.</p>
+          <div class="icon">🔑</div>
+          <h3>Una sola chiave digitale</h3>
+          <p>Funziona come un pass unico che apre l'accesso a piattaforme pubbliche e private, sia a livello nazionale che europeo.</p>
         </article>
         <article class="card">
-          <div class="icon">🌐</div>
-          <h3>Usare servizi online</h3>
-          <p>Puoi accedere, per esempio, a servizi della Pubblica Amministrazione e a servizi privati che aderiscono al
-            sistema.</p>
+          <div class="icon">📱</div>
+          <h3>Verso l'IT Wallet</h3>
+          <p>Attraverso l'app IO, l'Italia sta costruendo il portafoglio digitale pubblico per custodire documenti ufficiali direttamente sullo smartphone.</p>
         </article>
       </div>
-      <div class="note"><strong>Attenzione:</strong> identità digitale non significa semplicemente avere un profilo
-        social. SPID e CIE sono strumenti di identificazione per i servizi che li accettano: non sono automaticamente
-        richiesti per iscriversi ai social network.</div>
+      <div class="note"><strong>Perché riguarda proprio te a 15 anni (PNRR 2026 · ForumPA):</strong> il Piano Nazionale di Ripresa e Resilienza punta a far usare l'identità digitale ad almeno il <strong>70% della popolazione entro il 2026</strong>. Già a 15 anni puoi usarla con la CIE per il registro elettronico, borse di studio, abbonamenti ai trasporti o bonus dedicati agli studenti.</div>
     </section>
 
     <section class="section" id="strumenti">
       <div class="section-head">
-        <div class="kicker">02 · Gli strumenti in Italia</div>
-        <h2>SPID e CIE: cosa cambia?</h2>
-        <p class="lead">Sono due strumenti diversi che permettono di dimostrare la propria identità quando si accede a
-          servizi digitali aderenti.</p>
+        <div class="kicker">02 · Gli strumenti in Italia (AGID · Intesa.net)</div>
+        <h2>SPID, CIE e CNS: cosa cambia davvero?</h2>
+        <p class="lead">Gli strumenti ufficiali riconosciuti dallo Stato sono <strong>SPID</strong>, <strong>CIE</strong> e <strong>CNS</strong> (Carta Nazionale dei Servizi). Ognuno ha un proprio <em>Level of Assurance</em>, cioè un grado di sicurezza certificato a livello europeo in base a come viene rilasciato e usato.</p>
       </div>
       <div class="two-col">
         <article class="card">
           <div class="icon">🗝️</div>
-          <h3>SPID</h3>
-          <p>Il <strong>Sistema Pubblico di Identità Digitale</strong> è composto da credenziali personali rilasciate da
-            un gestore di identità digitale riconosciuto da AgID. Si usa scegliendo il pulsante “Entra con SPID” e
-            selezionando il proprio gestore.</p>
+          <h3>SPID (Sistema Pubblico di Identità Digitale)</h3>
+          <p>È un'identità digitale riconosciuta dallo Stato ma gestita da aziende accreditate (<em>identity provider</em>). Si basa su credenziali (e-mail e password) affiancate da un secondo fattore di verifica, come un codice temporaneo via SMS o l'impronta digitale su un'app dedicata.</p>
         </article>
         <article class="card">
           <div class="icon">💳</div>
-          <h3>CIE</h3>
-          <p>La <strong>Carta d'Identità Elettronica</strong> è il documento d'identità rilasciato dallo Stato, dotato
-            di componente elettronica. Con le credenziali CIE e, per il livello 3, la lettura del chip, permette di
-            accedere ai servizi aderenti.</p>
+          <h3>CIE (Carta d'Identità Elettronica) e CNS</h3>
+          <p>La <strong>CIE</strong> è la tessera rilasciata dal Comune che sta sostituendo la vecchia carta cartacea: integra un microchip con i tuoi dati e le impronte digitali, e si può usare già a 15 anni con l'app CieID. Si affianca alla <strong>CNS</strong> (come la Tessera Sanitaria con chip).</p>
         </article>
       </div>
-      <h3 style="margin:34px 0 14px">I livelli di autenticazione</h3>
+      <h3 style="margin:34px 0 14px">I numeri dell'identità digitale in Italia (Osservatori.net · Intesa.net)</h3>
       <div class="levels">
         <article class="level">
-          <div class="num">01</div>
-          <h3>Livello 1</h3>
-          <p>Accesso con nome utente e password.</p>
+          <div class="num">42,6M</div>
+          <h3>Identità SPID</h3>
+          <p>Identità SPID attive a marzo 2026: coprono l'85% dei cittadini maggiorenni in Italia (Politecnico di Milano).</p>
         </article>
         <article class="level">
-          <div class="num">02</div>
-          <h3>Livello 2</h3>
-          <p>Alle credenziali si aggiunge un secondo fattore, ad esempio un codice temporaneo (OTP) o una conferma
-            tramite app.</p>
+          <div class="num">53,6M</div>
+          <h3>CIE valide</h3>
+          <p>Carte d'Identità Elettroniche in corso di validità a marzo 2026 (circa 54M di residenti su quasi 59M, più i residenti all'estero).</p>
         </article>
         <article class="level">
-          <div class="num">03</div>
-          <h3>Livello 3</h3>
-          <p>Richiede un livello di verifica più elevato e l'uso di un dispositivo per leggere la carta o di altre
-            soluzioni fisiche previste dal gestore.</p>
+          <div class="num">11,4M</div>
+          <h3>Utenti App IO</h3>
+          <p>Persone che hanno usato attivamente l'app IO nell'ultimo anno ad aprile 2026 per gestire servizi e comunicazioni pubbliche.</p>
+        </article>
+        <article class="level">
+          <div class="num">19,1M</div>
+          <h3>Documenti su IO</h3>
+          <p>Documenti già salvati nella sezione "Documenti su IO" verso il pieno sviluppo dell'IT Wallet pubblico (aprile 2026).</p>
         </article>
       </div>
-      <p class="lead" style="font-size:.92rem;margin-top:14px">Non tutti i servizi richiedono lo stesso livello: è il
-        servizio online a indicare quale modalità di accesso è necessaria.</p>
+      <p class="lead" style="font-size:.92rem;margin-top:14px">Fonte dati: Osservatorio Digital Identity & Wallet della School of Management del Politecnico di Milano (marzo-aprile 2026) e Intesa.net.</p>
     </section>
 
     <section class="section" id="pro-contro">
       <div class="section-head">
-        <div class="kicker">03 · Valutare</div>
-        <h2>Opportunità e rischi</h2>
-        <p class="lead">L'identità digitale rende più semplice l'accesso ai servizi, ma richiede attenzione nella
-          gestione delle credenziali e dei dati personali.</p>
+        <div class="kicker">03 · Impatto e criticità (Namiral.com · ForumPA)</div>
+        <h2>Vantaggi e sfide nella gestione</h2>
+        <p class="lead">Integrare SPID e CIE nei sistemi informativi semplifica l'accesso ai servizi digitali per cittadini, scuole e aziende, ma comporta anche nuove sfide sulla protezione dei dati e degli accessi.</p>
       </div>
       <div class="two-col">
         <article class="panel good">
           <h3>✓ I vantaggi</h3>
           <div class="point">
             <div class="dot">✓</div>
-            <div><b>Meno spostamenti</b><span>Molte pratiche possono essere svolte online, senza recarsi allo
-                sportello.</span></div>
+            <div><b>Un accesso unico, meno password</b><span>Puoi entrare in portali pubblici e privati aderenti senza dover creare decine di account e password diverse.</span></div>
           </div>
           <div class="point">
             <div class="dot">✓</div>
-            <div><b>Accesso più semplice</b><span>Un sistema di autenticazione riconosciuto permette di usare diversi
-                servizi aderenti.</span></div>
+            <div><b>Meno burocrazia e costi ridotti</b><span>L'adozione uniforme di SPID e CIE in tutta Italia evita file allo sportello e fa risparmiare risorse alle amministrazioni.</span></div>
           </div>
           <div class="point">
             <div class="dot">✓</div>
-            <div><b>Verifica dell'identità</b><span>Il servizio può riconoscere l'utente con procedure di autenticazione
-                definite.</span></div>
+            <div><b>Efficienza in cloud e mobilità</b><span>Per enti e organizzazioni una gestione digitale degli accessi migliora velocità, lavoro da remoto e produttività.</span></div>
           </div>
           <div class="point">
             <div class="dot">✓</div>
-            <div><b>Disponibilità</b><span>I servizi online possono essere raggiunti anche fuori dagli orari degli
-                sportelli, se il servizio è attivo.</span></div>
+            <div><b>Privacy tutelata dal GDPR</b><span>I sistemi ufficiali sono progettati per condividere solo i dati strettamente necessari, rispettando il regolamento europeo GDPR.</span></div>
           </div>
         </article>
         <article class="panel risk">
-          <h3>! I rischi e i limiti</h3>
+          <h3>! Rischi e sfide operative</h3>
           <div class="point">
             <div class="dot">!</div>
-            <div><b>Furto delle credenziali</b><span>Se qualcuno ottiene password o codici di accesso, potrebbe tentare
-                di entrare nei servizi a tuo nome.</span></div>
+            <div><b>Protezione degli accessi in cloud</b><span>Più i servizi sono connessi e accessibili ovunque, più le Pubbliche Amministrazioni devono difendersi da accessi non autorizzati.</span></div>
           </div>
           <div class="point">
             <div class="dot">!</div>
-            <div><b>Phishing e truffe</b><span>Messaggi e siti falsi possono imitare enti o gestori per rubare
-                dati.</span></div>
+            <div><b>Enormi flussi di dati sensibili</b><span>Ogni autenticazione genera scambi di informazioni che vanno protetti da furti d'identità, phishing e violazioni.</span></div>
           </div>
           <div class="point">
             <div class="dot">!</div>
-            <div><b>Dipendenza dalla tecnologia</b><span>Connessione, dispositivo o servizio non disponibili possono
-                impedire temporaneamente l'accesso.</span></div>
+            <div><b>Gestione di ruoli e privilegi</b><span>Nei sistemi complessi bisogna evitare che un utente ottenga permessi superiori al proprio ruolo (es. studente vs docente).</span></div>
           </div>
           <div class="point">
             <div class="dot">!</div>
-            <div><b>Attenzione ai dati</b><span>Bisogna capire quali dati si condividono e con quale servizio, evitando
-                autorizzazioni non necessarie.</span></div>
+            <div><b>Accessi multi-dispositivo</b><span>Connettersi da smartphone, tablet e PC diversi aumenta i punti d'ingresso da monitorare costantemente.</span></div>
           </div>
         </article>
       </div>
@@ -869,35 +860,30 @@
 
     <section class="section" id="sicurezza">
       <div class="section-head">
-        <div class="kicker">04 · Proteggiti</div>
-        <h2>La sicurezza parte da te</h2>
-        <p class="lead">Alcune abitudini semplici riducono il rischio di truffe e accessi non autorizzati.</p>
+        <div class="kicker">04 · Dietro le quinte tecnologiche (ForumPA)</div>
+        <h2>Identity Access Management (IAM) e innovazione</h2>
+        <p class="lead">Dietro un semplice clic su "Entra con SPID o CIE" lavorano piattaforme di <strong>Identity Access Management (IAM)</strong> che oggi integrano <strong>intelligenza artificiale</strong>, <strong>machine learning</strong> e <strong>blockchain</strong> per proteggere reti e utenti.</p>
       </div>
       <div class="safety">
         <div class="safety-list">
           <div class="safety-item"><span class="check">✓</span>
-            <div><strong>Non condividere password e OTP</strong><br><span>Non comunicarli a nessuno, nemmeno a chi dice
-                di essere un operatore.</span></div>
+            <div><strong>Identificazione e convalida</strong><br><span>I sistemi IAM verificano che le credenziali corrispondano davvero all'utente legittimo prima di aprire la sessione.</span></div>
           </div>
           <div class="safety-item"><span class="check">✓</span>
-            <div><strong>Controlla il sito</strong><br><span>Verifica attentamente l'indirizzo prima di inserire
-                credenziali.</span></div>
+            <div><strong>Autorizzazione basata sui ruoli</strong><br><span>Assegnano permessi e privilegi specifici in base al ruolo associato a quell'identità digitale.</span></div>
           </div>
           <div class="safety-item"><span class="check">✓</span>
-            <div><strong>Diffida dai messaggi urgenti</strong><br><span>Non aprire link sospetti ricevuti via SMS, email
-                o chat.</span></div>
+            <div><strong>Monitoraggio multi-dispositivo</strong><br><span>Tracciano gli accessi provenienti da dispositivi diversi in cloud e in mobilità per individuare comportamenti insoliti.</span></div>
           </div>
           <div class="safety-item"><span class="check">✓</span>
-            <div><strong>Proteggi i dispositivi</strong><br><span>Mantieni aggiornati sistema operativo, browser e app
-                ufficiali.</span></div>
+            <div><strong>AI e Machine Learning</strong><br><span>Analizzano in tempo reale i modelli di accesso per bloccare anomalie e supportare i team di sicurezza informatica.</span></div>
           </div>
           <div class="safety-item"><span class="check">✓</span>
-            <div><strong>Usa password robuste</strong><br><span>Scegli password uniche e difficili da indovinare.</span>
+            <div><strong>Blockchain e verificabilità</strong><br><span>Offrono architetture decentralizzate e non alterabili per rendere più sicura la gestione delle identità digitali.</span>
             </div>
           </div>
           <div class="safety-item"><span class="check">✓</span>
-            <div><strong>Controlla le notifiche</strong><br><span>Se ricevi una richiesta di accesso che non hai
-                avviato, non approvarla.</span></div>
+            <div><strong>Sicurezza e conformità GDPR</strong><br><span>Assicurano che l'intero flusso di dati rispetti gli standard europei di riservatezza e protezione della privacy.</span></div>
           </div>
         </div>
       </div>
@@ -907,16 +893,14 @@
       <div class="section-head">
         <div class="kicker">05 · Mettiti alla prova</div>
         <h2>Quanto ne sai?</h2>
-        <p class="lead">Rispondi alle domande e scopri se hai capito i concetti fondamentali.</p>
+        <p class="lead">Metti alla prova quello che hai imparato su SPID, CIE, dati 2026 e sistemi IAM.</p>
       </div>
       <div class="quiz" id="quizBox">
         <div class="quiz-top"><span id="questionCount">Domanda 1 di 5</span><span id="scoreLive">Punteggio: 0</span>
         </div>
         <div class="progress"><span id="progressBar" style="width: 0%;"></span></div>
-        <h3 id="questionText">Che cos'è SPID?</h3>
-        <div class="answers" id="answers"><button class="answer" type="button">Un social network
-            pubblico</button><button class="answer" type="button">Il Sistema Pubblico di Identità
-            Digitale</button><button class="answer" type="button">Un documento cartaceo</button></div>
+        <h3 id="questionText">Quali sono gli strumenti ufficiali di identificazione per accedere ai servizi online in Italia secondo AGID?</h3>
+        <div class="answers" id="answers"></div>
         <div class="quiz-feedback" id="feedback" aria-live="polite"></div>
         <div class="quiz-controls"><button class="btn btn-ghost" style="color:var(--ink);border-color:var(--line)"
             id="restartBtn">Ricomincia</button><button class="btn btn-blue" id="nextBtn" disabled="">Conferma
@@ -928,30 +912,28 @@
     <section class="section" id="fonti">
       <div class="section-head">
         <div class="kicker">Per approfondire</div>
-        <h2>Fonti ufficiali</h2>
-        <p class="lead">Le informazioni del prototipo sono state verificate consultando portali istituzionali. Per
-          procedure e aggiornamenti, fai sempre riferimento alle pagine ufficiali.</p>
+        <h2>Fonti consultate</h2>
+        <p class="lead">I dati, le definizioni e gli approfondimenti tecnologici di questa pagina provengono dalle seguenti fonti:</p>
       </div>
       <div class="sources">
-        <a class="source" href="https://www.spid.gov.it/cos-e-spid/" target="_blank" rel="noopener"><strong>SPID.gov.it
-            ↗</strong><small>Che cos'è SPID e come funziona.</small></a>
-        <a class="source" href="https://www.agid.gov.it/it/piattaforme/spid.html" target="_blank"
-          rel="noopener"><strong>AgID ↗</strong><small>Informazioni istituzionali sul Sistema SPID.</small></a>
-        <a class="source" href="https://www.cartaidentita.interno.gov.it/info-utili/identificazione-digitale/"
-          target="_blank" rel="noopener"><strong>Carta d'Identità Elettronica ↗</strong><small>Identificazione digitale
-            e livelli di accesso CIE.</small></a>
-        <a class="source" href="https://www.agid.gov.it/it/domande-frequenti/spid" target="_blank"
-          rel="noopener"><strong>FAQ AgID ↗</strong><small>Domande frequenti e livelli di sicurezza SPID.</small></a>
+        <a class="source" href="https://www.agid.gov.it/" target="_blank" rel="noopener"><strong>AGID ↗</strong><small>Definizione di identità digitale e strumenti ufficiali (SPID, CIE, CNS).</small></a>
+        <a class="source" href="https://www.osservatori.net/" target="_blank"
+          rel="noopener"><strong>Osservatori.net (Politecnico di Milano) ↗</strong><small>Dati marzo-aprile 2026 su SPID (42,6M), CIE (53,6M), App IO e IT Wallet.</small></a>
+        <a class="source" href="https://www.intesa.it/"
+          target="_blank" rel="noopener"><strong>Intesa.net ↗</strong><small>Differenze tra CIE e SPID, microchip, identity provider e Level of Assurance UE.</small></a>
+        <a class="source" href="https://www.namiral.com/" target="_blank"
+          rel="noopener"><strong>Namiral.com ↗</strong><small>Integrazione nei sistemi delle PA, risparmio risorse e tutela privacy.</small></a>
+        <a class="source" href="https://www.forumpa.it/" target="_blank"
+          rel="noopener"><strong>ForumPA.it ↗</strong><small>Obiettivo PNRR 2026 (70% popolazione), GDPR, sistemi IAM, AI, ML e blockchain.</small></a>
       </div>
     </section>
   </main>
   <footer>
     <div class="footer-inner">
-      <div><strong>Identità Digitale</strong>
-        <p>Un progetto di Educazione Civica e TPSIT</p>
+      <div><strong>Identità Digitale · Edizione 15+</strong>
+        <p>Risorsa didattica rivolta a studenti di 15 anni · Educazione Civica e TPSIT</p>
       </div>
-      <p class="disclaimer">Prototipo didattico a scopo informativo. Non raccoglie credenziali né dati personali. I
-        servizi e le procedure possono cambiare: consulta sempre le fonti ufficiali.</p>
+      <p class="disclaimer">Prototipo didattico rivolto a quindicenni, basato su fonti AGID, Osservatori.net, Intesa.net, Namiral.com e ForumPA.it. Non raccoglie credenziali né dati personali.</p>
     </div>
   </footer>
 
@@ -962,11 +944,11 @@
     navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { navlinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }));
 
     const questions = [
-      { q: 'Che cos\'è SPID?', a: ['Un social network pubblico', 'Il Sistema Pubblico di Identità Digitale', 'Un documento cartaceo'], correct: 1, why: 'SPID è un sistema di identità digitale con credenziali personali, rilasciate da gestori riconosciuti.' },
-      { q: 'Che cos\'è la CIE?', a: ['La Carta d’Identità Elettronica', 'Un’app per messaggiare', 'Una password temporanea'], correct: 0, why: 'La CIE è il documento d’identità elettronico rilasciato dallo Stato e può essere usato anche per accedere ai servizi online.' },
-      { q: 'Cosa aggiunge in genere il livello 2 rispetto al livello 1?', a: ['Un secondo fattore, come un codice OTP', 'La condivisione della password con un amico', 'Nessun controllo aggiuntivo'], correct: 0, why: 'Il livello 2 aggiunge un secondo fattore di autenticazione, ad esempio un codice temporaneo o una conferma tramite app.' },
-      { q: 'Ricevi un SMS che ti chiede password e codice OTP. Cosa fai?', a: ['Rispondo subito', 'Lo inoltro agli amici', 'Non condivido i codici e verifico tramite il canale ufficiale'], correct: 2, why: 'Password e OTP sono personali. Non comunicarli tramite messaggi o telefonate.' },
-      { q: 'SPID e CIE sono obbligatori per aprire un profilo su qualsiasi social?', a: ['Sì, sempre', 'No, sono strumenti per i servizi che li accettano', 'Solo se si usa uno smartphone'], correct: 1, why: 'SPID e CIE servono per autenticarsi presso servizi aderenti; non sono un requisito generale per creare profili social.' }
+      { q: 'Quali sono gli strumenti ufficiali di identificazione per accedere ai servizi online in Italia secondo AGID?', a: ['Solo profilo Instagram e indirizzo e-mail', 'SPID, CIE e CNS', 'Esclusivamente la carta d’identità cartacea'], correct: 1, why: 'Secondo AGID gli strumenti ufficiali sono SPID (Sistema Pubblico di Identità Digitale), CIE (Carta d’Identità Elettronica) e CNS (Carta Nazionale dei Servizi).' },
+      { q: 'Secondo l’Osservatorio del Politecnico di Milano (marzo 2026), quante sono le identità SPID erogate in Italia?', a: ['11,4 milioni', '42,6 milioni (85% dei maggiorenni)', '19,1 milioni'], correct: 1, why: 'A marzo 2026 si stimano 42,6 milioni di identità SPID erogate e 53,6 milioni di CIE valide.' },
+      { q: 'Qual è l’obiettivo fissato dal PNRR entro il 2026 per la diffusione dell’identità digitale?', a: ['Raggiungere almeno il 70% della popolazione', 'Eliminare completamente l’App IO', 'Limitare l’identità digitale ai soli lavoratori'], correct: 0, why: 'Il PNRR ha tra i suoi obiettivi quello di assicurare che l’identità digitale venga usata entro il 2026 dal 70% della popolazione.' },
+      { q: 'Quale caratteristica distingue la CIE rispetto allo SPID?', a: ['Viene rilasciata da privati senza microchip', 'È rilasciata dal Comune e contiene un microchip con dati biometrici come le impronte digitali', 'Non ha validità nell’Unione Europea'], correct: 1, why: 'La CIE è rilasciata dal Comune di residenza ed è dotata di microchip con dati biometrici; lo SPID invece è rilasciato da identity provider anche privati.' },
+      { q: 'A cosa servono i moderni sistemi di Identity Access Management (IAM)?', a: ['A sostituire il browser web', 'A identificare gli utenti, autorizzarli in base ai ruoli e monitorare gli accessi garantendo privacy e sicurezza', 'A disattivare i servizi cloud'], correct: 1, why: 'I sistemi IAM, supportati anche da AI, machine learning e blockchain, gestiscono autenticazione, permessi basati sui ruoli, monitoraggio degli accessi e conformità GDPR.' }
     ];
     let current = 0, score = 0, selected = null, answered = false;
     const questionText = document.getElementById('questionText'), answers = document.getElementById('answers'), feedback = document.getElementById('feedback'), nextBtn = document.getElementById('nextBtn'), restartBtn = document.getElementById('restartBtn'), finalResult = document.getElementById('finalResult');
