@@ -13,10 +13,10 @@
       --blue: #2457d6;
       --cyan: #dff4ff;
       --ink: #17243a;
-      --muted: #506076;
+      --muted: #4b5b70;
       --paper: #f6f8fc;
-      --green: #147d54;
-      --red: #b33a45;
+      --green: #0d6844;
+      --red: #9e2a35;
       --line: #e4eaf2;
       --white: #fff;
       --shadow: 0 16px 45px rgba(20, 42, 80, .09)
@@ -116,7 +116,8 @@
     }
 
     .hero {
-      background: radial-gradient(circle at 82% 18%, #386ce5 0, transparent 28%), linear-gradient(120deg, #10233f, #193e77 65%, #2457d6);
+      background-color: #10233f;
+      background-image: radial-gradient(circle at 82% 18%, #386ce5 0, transparent 28%), linear-gradient(120deg, #10233f, #193e77 65%, #2457d6);
       color: white;
       overflow: hidden
     }
@@ -136,7 +137,7 @@
       text-transform: uppercase;
       letter-spacing: .16em;
       font-weight: 800;
-      color: #b8d0ff
+      color: #d9e6ff
     }
 
     .hero h1 {
@@ -186,7 +187,7 @@
     .btn-outline {
       border: 1px solid var(--line);
       color: var(--ink);
-      background: transparent
+      background: white
     }
 
     .hero-art {
@@ -226,7 +227,8 @@
       width: 220px;
       padding: 22px;
       border-radius: 22px;
-      background: linear-gradient(145deg, #fff, #e7efff);
+      background-color: #ffffff;
+      background-image: linear-gradient(145deg, #fff, #e7efff);
       color: var(--navy);
       box-shadow: 0 24px 55px #07152c66;
       transform: rotate(-7deg);
@@ -247,7 +249,7 @@
     }
 
     .id-card small {
-      color: #4f5e73
+      color: #46566d
     }
 
     .floating {
@@ -358,7 +360,7 @@
       background: #edf3ff;
       padding: 16px 18px;
       border-radius: 0 14px 14px 0;
-      color: #293b56;
+      color: #1d2e47;
       margin-top: 22px
     }
 
@@ -438,7 +440,7 @@
     .level .num {
       font-size: 1.85rem;
       font-weight: 900;
-      color: #b4caff
+      color: #c2d5ff
     }
 
     .level h3 {
@@ -448,7 +450,7 @@
 
     .level p {
       margin: 0;
-      color: #dde6f5;
+      color: #e2eaf7;
       font-size: .9rem
     }
 
@@ -569,7 +571,8 @@
     }
 
     .btn-blue:disabled {
-      opacity: .55;
+      background: #4e5d75;
+      color: white;
       cursor: not-allowed
     }
 
@@ -625,7 +628,7 @@
 
     .disclaimer {
       font-size: .83rem;
-      color: #c2cfe3;
+      color: #cdd9ec;
       max-width: 650px
     }
 
@@ -750,7 +753,7 @@
         <div class="actions"><a class="btn btn-primary" href="#cos-e">Inizia a esplorare ↓</a><a class="btn btn-ghost"
             href="#quiz">Fai il quiz</a></div>
       </div>
-      <div class="hero-art" role="img" aria-label="Illustrazione stilizzata di una carta digitale">
+      <div class="hero-art" aria-hidden="true">
         <div class="orbit">
           <div class="id-card"><small>PROFILO · TARGET 15 ANNI</small>
             <div class="chip"></div><strong>Chiave Digitale</strong><small>SPID · CIE · CNS · IT Wallet</small>
@@ -841,38 +844,38 @@
         <article class="panel good">
           <h3>✓ I vantaggi</h3>
           <div class="point">
-            <div class="dot">✓</div>
+            <div class="dot" aria-hidden="true">✓</div>
             <div><b>Un accesso unico, meno password</b><span>Puoi entrare in portali pubblici e privati aderenti senza dover creare decine di account e password diverse.</span></div>
           </div>
           <div class="point">
-            <div class="dot">✓</div>
+            <div class="dot" aria-hidden="true">✓</div>
             <div><b>Meno burocrazia e costi ridotti</b><span>L'adozione uniforme di SPID e CIE in tutta Italia evita file allo sportello e fa risparmiare risorse alle amministrazioni.</span></div>
           </div>
           <div class="point">
-            <div class="dot">✓</div>
+            <div class="dot" aria-hidden="true">✓</div>
             <div><b>Efficienza in cloud e mobilità</b><span>Per enti e organizzazioni una gestione digitale degli accessi migliora velocità, lavoro da remoto e produttività.</span></div>
           </div>
           <div class="point">
-            <div class="dot">✓</div>
+            <div class="dot" aria-hidden="true">✓</div>
             <div><b>Privacy tutelata dal GDPR</b><span>I sistemi ufficiali sono progettati per condividere solo i dati strettamente necessari, rispettando il regolamento europeo GDPR.</span></div>
           </div>
         </article>
         <article class="panel risk">
           <h3>! Rischi e sfide operative</h3>
           <div class="point">
-            <div class="dot">!</div>
+            <div class="dot" aria-hidden="true">!</div>
             <div><b>Protezione degli accessi in cloud</b><span>Più i servizi sono connessi e accessibili ovunque, più le Pubbliche Amministrazioni devono difendersi da accessi non autorizzati.</span></div>
           </div>
           <div class="point">
-            <div class="dot">!</div>
+            <div class="dot" aria-hidden="true">!</div>
             <div><b>Enormi flussi di dati sensibili</b><span>Ogni autenticazione genera scambi di informazioni che vanno protetti da furti d'identità, phishing e violazioni.</span></div>
           </div>
           <div class="point">
-            <div class="dot">!</div>
+            <div class="dot" aria-hidden="true">!</div>
             <div><b>Gestione di ruoli e privilegi</b><span>Nei sistemi complessi bisogna evitare che un utente ottenga permessi superiori al proprio ruolo (es. studente vs docente).</span></div>
           </div>
           <div class="point">
-            <div class="dot">!</div>
+            <div class="dot" aria-hidden="true">!</div>
             <div><b>Accessi multi-dispositivo</b><span>Connettersi da smartphone, tablet e PC diversi aumenta i punti d'ingresso da monitorare costantemente.</span></div>
           </div>
         </article>
@@ -887,23 +890,23 @@
       </div>
       <div class="safety">
         <div class="safety-list">
-          <div class="safety-item"><span class="check">✓</span>
+          <div class="safety-item"><span class="check" aria-hidden="true">✓</span>
             <div><strong>Identificazione e convalida</strong><br><span>I sistemi IAM verificano che le credenziali corrispondano davvero all'utente legittimo prima di aprire la sessione.</span></div>
           </div>
-          <div class="safety-item"><span class="check">✓</span>
+          <div class="safety-item"><span class="check" aria-hidden="true">✓</span>
             <div><strong>Autorizzazione basata sui ruoli</strong><br><span>Assegnano permessi e privilegi specifici in base al ruolo associato a quell'identità digitale.</span></div>
           </div>
-          <div class="safety-item"><span class="check">✓</span>
+          <div class="safety-item"><span class="check" aria-hidden="true">✓</span>
             <div><strong>Monitoraggio multi-dispositivo</strong><br><span>Tracciano gli accessi provenienti da dispositivi diversi in cloud e in mobilità per individuare comportamenti insoliti.</span></div>
           </div>
-          <div class="safety-item"><span class="check">✓</span>
+          <div class="safety-item"><span class="check" aria-hidden="true">✓</span>
             <div><strong>AI e Machine Learning</strong><br><span>Analizzano in tempo reale i modelli di accesso per bloccare anomalie e supportare i team di sicurezza informatica.</span></div>
           </div>
-          <div class="safety-item"><span class="check">✓</span>
+          <div class="safety-item"><span class="check" aria-hidden="true">✓</span>
             <div><strong>Blockchain e verificabilità</strong><br><span>Offrono architetture decentralizzate e non alterabili per rendere più sicura la gestione delle identità digitali.</span>
             </div>
           </div>
-          <div class="safety-item"><span class="check">✓</span>
+          <div class="safety-item"><span class="check" aria-hidden="true">✓</span>
             <div><strong>Sicurezza e conformità GDPR</strong><br><span>Assicurano che l'intero flusso di dati rispetti gli standard europei di riservatezza e protezione della privacy.</span></div>
           </div>
         </div>
@@ -926,7 +929,7 @@
         <div class="quiz-controls"><button type="button" class="btn btn-outline"
             id="restartBtn">Ricomincia</button><button type="button" class="btn btn-blue" id="nextBtn">Conferma
             risposta</button></div>
-        <div id="finalResult" class="result" hidden></div>
+        <div id="finalResult" class="result"></div>
       </div>
     </section>
 
@@ -937,17 +940,17 @@
         <p class="lead">I dati, le definizioni e gli approfondimenti tecnologici di questa pagina provengono dai portali istituzionali e dalle ricerche citate:</p>
       </div>
       <div class="sources">
-        <a class="source" href="https://www.spid.gov.it/cos-e-spid/" target="_blank" rel="noopener"><strong>SPID.gov.it ↗</strong><small>Portale ufficiale: che cos'è SPID e come funziona.</small></a>
+        <a class="source" href="https://www.spid.gov.it/cos-e-spid/" target="_blank" rel="noopener noreferrer"><strong>SPID.gov.it ↗</strong><small>Portale ufficiale: che cos'è SPID e come funziona.</small></a>
         <a class="source" href="https://www.agid.gov.it/it/piattaforme/spid.html" target="_blank"
-          rel="noopener"><strong>AgID · Piattaforma SPID ↗</strong><small>Definizione ufficiale di identità digitale, SPID, CIE e CNS.</small></a>
+          rel="noopener noreferrer"><strong>AgID · Piattaforma SPID ↗</strong><small>Definizione ufficiale di identità digitale, SPID, CIE e CNS.</small></a>
         <a class="source" href="https://www.cartaidentita.interno.gov.it/info-utili/identificazione-digitale/"
-          target="_blank" rel="noopener"><strong>Carta d'Identità Elettronica ↗</strong><small>Ministero dell'Interno: identificazione digitale e microchip CIE.</small></a>
+          target="_blank" rel="noopener noreferrer"><strong>Carta d'Identità Elettronica ↗</strong><small>Ministero dell'Interno: identificazione digitale e microchip CIE.</small></a>
         <a class="source" href="https://www.agid.gov.it/it/domande-frequenti/spid" target="_blank"
-          rel="noopener"><strong>FAQ AgID ↗</strong><small>Domande frequenti e livelli di sicurezza riconosciuti in UE.</small></a>
+          rel="noopener noreferrer"><strong>FAQ AgID ↗</strong><small>Domande frequenti e livelli di sicurezza riconosciuti in UE.</small></a>
         <a class="source" href="https://www.osservatori.net/" target="_blank"
-          rel="noopener"><strong>Osservatori.net (Politecnico di Milano) ↗</strong><small>Dati marzo-aprile 2026 su SPID (42,6M), CIE (53,6M), App IO e IT Wallet.</small></a>
+          rel="noopener noreferrer"><strong>Osservatori.net (Politecnico di Milano) ↗</strong><small>Dati marzo-aprile 2026 su SPID (42,6M), CIE (53,6M), App IO e IT Wallet.</small></a>
         <a class="source" href="https://www.forumpa.it/" target="_blank"
-          rel="noopener"><strong>ForumPA · Intesa · Namiral ↗</strong><small>Obiettivo PNRR 2026 (70%), GDPR, sistemi IAM, AI, ML e blockchain.</small></a>
+          rel="noopener noreferrer"><strong>ForumPA · Intesa · Namiral ↗</strong><small>Obiettivo PNRR 2026 (70%), GDPR, sistemi IAM, AI, ML e blockchain.</small></a>
       </div>
     </section>
   </main>

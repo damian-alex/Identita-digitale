@@ -96,9 +96,28 @@ jobs:
 
       - name: Check accessibility
         run: |
-          npx --yes http-server . -p 8080 -s > /tmp/server.log 2>&1 &
-          sleep 5
-          npx --yes pa11y-ci http://localhost:8080/index.html
+          cat << 'EOF' > /tmp/pa11yci.json
+          {
+            "defaults": {
+              "chromeLaunchConfig": {
+                "args": ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"]
+              }
+            },
+            "urls": [
+              "http://localhost:8080/index.html"
+            ]
+          }
+          EOF
+          python3 -m http.server 8080 > /tmp/server.log 2>&1 &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID 2>/dev/null || true" EXIT
+          for i in $(seq 1 20); do
+            if curl -sf http://localhost:8080/index.html > /dev/null; then
+              break
+            fi
+            sleep 0.5
+          done
+          npx --yes pa11y-ci -c /tmp/pa11yci.json
 
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
