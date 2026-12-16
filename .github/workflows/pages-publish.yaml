@@ -1,3 +1,4 @@
+
 name: Deploy to GitHub Pages
 
 on:
@@ -80,6 +81,23 @@ jobs:
             console.log("All 3 checks passed.");
           '
 
+      - name: Check for placeholders
+        run: |
+          if grep -rn -e "Lorem ipsum" -e "TODO" --include="*.html" --exclude-dir=.git --exclude-dir=node_modules .; then
+            echo "Errore: trovati segnaposto nel sito!"
+            exit 1
+          fi
+          echo "Nessun segnaposto trovato."
+
+      - name: Validate HTML
+        run: npx --yes html-validate "**/*.html"
+
+      - name: Check accessibility
+        run: |
+          npx --yes http-server . -p 8080 -s > /tmp/server.log 2>&1 &
+          sleep 5
+          npx --yes pa11y-ci http://localhost:8080/index.html
+
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
         with:
@@ -88,4 +106,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-      
