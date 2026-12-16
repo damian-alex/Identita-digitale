@@ -1,4 +1,3 @@
-
 name: Deploy to GitHub Pages
 
 on:
@@ -69,7 +68,9 @@ jobs:
               "https://www.spid.gov.it/cos-e-spid/",
               "https://www.agid.gov.it/it/piattaforme/spid.html",
               "https://www.cartaidentita.interno.gov.it/info-utili/identificazione-digitale/",
-              "https://www.agid.gov.it/it/domande-frequenti/spid"
+              "https://www.agid.gov.it/it/domande-frequenti/spid",
+              "https://www.osservatori.net/",
+              "https://www.forumpa.it/"
             ];
 
             for (const url of requiredLinks) {

@@ -13,7 +13,7 @@
       --blue: #2457d6;
       --cyan: #dff4ff;
       --ink: #17243a;
-      --muted: #607086;
+      --muted: #506076;
       --paper: #f6f8fc;
       --green: #147d54;
       --red: #b33a45;
@@ -83,7 +83,7 @@
       color: white;
       display: grid;
       place-items: center;
-      font-size: 19px
+      font-size: 17px
     }
 
     .navlinks {
@@ -132,7 +132,7 @@
       text-transform: uppercase;
       letter-spacing: .16em;
       font-weight: 800;
-      color: #a9c5ff
+      color: #b8d0ff
     }
 
     .hero h1 {
@@ -145,7 +145,7 @@
 
     .hero p {
       font-size: 1.12rem;
-      color: #dce7ff;
+      color: #e4edff;
       max-width: 580px
     }
 
@@ -174,7 +174,7 @@
     }
 
     .btn-ghost {
-      border: 1px solid #7898d4;
+      border: 1px solid #8ea9de;
       color: white;
       background: transparent
     }
@@ -237,7 +237,7 @@
     }
 
     .id-card small {
-      color: #64748b
+      color: #4f5e73
     }
 
     .floating {
@@ -338,7 +338,7 @@
       background: #edf3ff;
       padding: 16px 18px;
       border-radius: 0 14px 14px 0;
-      color: #344967;
+      color: #293b56;
       margin-top: 22px
     }
 
@@ -418,7 +418,7 @@
     .level .num {
       font-size: 1.85rem;
       font-weight: 900;
-      color: #9ebaff
+      color: #b4caff
     }
 
     .level h3 {
@@ -428,7 +428,7 @@
 
     .level p {
       margin: 0;
-      color: #d4def0;
+      color: #dde6f5;
       font-size: .9rem
     }
 
@@ -549,7 +549,7 @@
     }
 
     .btn-blue:disabled {
-      opacity: .45;
+      opacity: .55;
       cursor: not-allowed
     }
 
@@ -584,7 +584,7 @@
 
     footer {
       background: var(--navy);
-      color: #d8e2f3;
+      color: #e2eaf7;
       margin-top: 30px
     }
 
@@ -605,7 +605,7 @@
 
     .disclaimer {
       font-size: .83rem;
-      color: #aebdd4;
+      color: #c2cfe3;
       max-width: 650px
     }
 
@@ -613,6 +613,7 @@
       .levels {
         grid-template-columns: repeat(2, 1fr)
       }
+
       .sources {
         grid-template-columns: repeat(2, 1fr)
       }
@@ -712,10 +713,10 @@
     <nav class="nav" aria-label="Navigazione principale">
       <a class="brand" href="#home"><span class="brand-mark">15+</span><span>Identità<span
             style="color:var(--blue)">Digitale</span></span></a>
-      <button class="menu-btn" id="menuBtn" aria-label="Apri il menu" aria-expanded="false">☰</button>
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Apri il menu" aria-expanded="false">☰</button>
       <div class="navlinks" id="navlinks">
         <a href="#cos-e">Cos'è</a><a href="#strumenti">SPID, CIE e CNS</a><a href="#pro-contro">Vantaggi e rischi</a><a
-          href="#sicurezza">Gestione & IAM</a><a href="#quiz">Quiz</a>
+          href="#sicurezza">Gestione &amp; IAM</a><a href="#quiz">Quiz</a>
       </div>
     </nav>
   </header>
@@ -723,13 +724,13 @@
   <section class="hero" id="home">
     <div class="hero-inner">
       <div>
-        <div class="eyebrow">Guida per 15enni · Educazione civica & TPSIT</div>
+        <div class="eyebrow">Guida per 15enni · Educazione civica &amp; TPSIT</div>
         <h1>Hai 15 anni:<br>questa è la tua chiave digitale.</h1>
         <p>Un percorso pensato per chi ha 15 anni e vuole capire davvero come funzionano i servizi online, oltre i social. Scopri come l'identità digitale ti permette di identificarti in modo univoco e sicuro con la Pubblica Amministrazione e i privati, in Italia e in Europa.</p>
         <div class="actions"><a class="btn btn-primary" href="#cos-e">Inizia a esplorare ↓</a><a class="btn btn-ghost"
             href="#quiz">Fai il quiz</a></div>
       </div>
-      <div class="hero-art" aria-label="Illustrazione stilizzata di una carta digitale">
+      <div class="hero-art" role="img" aria-label="Illustrazione stilizzata di una carta digitale">
         <div class="orbit">
           <div class="id-card"><small>PROFILO · TARGET 15 ANNI</small>
             <div class="chip"></div><strong>Chiave Digitale</strong><small>SPID · CIE · CNS · IT Wallet</small>
@@ -748,17 +749,17 @@
       </div>
       <div class="grid">
         <article class="card">
-          <div class="icon">🪪</div>
+          <div class="icon" aria-hidden="true">🪪</div>
           <h3>Identificazione univoca</h3>
           <p>Garantisce che dietro uno schermo ci sia davvero tu e non qualcun altro, abilitando interazioni sicure e legalmente valide.</p>
         </article>
         <article class="card">
-          <div class="icon">🔑</div>
+          <div class="icon" aria-hidden="true">🔑</div>
           <h3>Una sola chiave digitale</h3>
           <p>Funziona come un pass unico che apre l'accesso a piattaforme pubbliche e private, sia a livello nazionale che europeo.</p>
         </article>
         <article class="card">
-          <div class="icon">📱</div>
+          <div class="icon" aria-hidden="true">📱</div>
           <h3>Verso l'IT Wallet</h3>
           <p>Attraverso l'app IO, l'Italia sta costruendo il portafoglio digitale pubblico per custodire documenti ufficiali direttamente sullo smartphone.</p>
         </article>
@@ -774,12 +775,12 @@
       </div>
       <div class="two-col">
         <article class="card">
-          <div class="icon">🗝️</div>
+          <div class="icon" aria-hidden="true">🗝️</div>
           <h3>SPID (Sistema Pubblico di Identità Digitale)</h3>
           <p>È un'identità digitale riconosciuta dallo Stato ma gestita da aziende accreditate (<em>identity provider</em>). Si basa su credenziali (e-mail e password) affiancate da un secondo fattore di verifica, come un codice temporaneo via SMS o l'impronta digitale su un'app dedicata.</p>
         </article>
         <article class="card">
-          <div class="icon">💳</div>
+          <div class="icon" aria-hidden="true">💳</div>
           <h3>CIE (Carta d'Identità Elettronica) e CNS</h3>
           <p>La <strong>CIE</strong> è la tessera rilasciata dal Comune che sta sostituendo la vecchia carta cartacea: integra un microchip con i tuoi dati e le impronte digitali, e si può usare già a 15 anni con l'app CieID. Si affianca alla <strong>CNS</strong> (come la Tessera Sanitaria con chip).</p>
         </article>
@@ -807,7 +808,7 @@
           <p>Documenti già salvati nella sezione "Documenti su IO" verso il pieno sviluppo dell'IT Wallet pubblico (aprile 2026).</p>
         </article>
       </div>
-      <p class="lead" style="font-size:.92rem;margin-top:14px">Fonte dati: Osservatorio Digital Identity & Wallet della School of Management del Politecnico di Milano (marzo-aprile 2026) e Intesa.net.</p>
+      <p class="lead" style="font-size:.92rem;margin-top:14px">Fonte dati: Osservatorio Digital Identity &amp; Wallet della School of Management del Politecnico di Milano (marzo-aprile 2026) e Intesa.net.</p>
     </section>
 
     <section class="section" id="pro-contro">
@@ -902,29 +903,31 @@
         <h3 id="questionText">Quali sono gli strumenti ufficiali di identificazione per accedere ai servizi online in Italia secondo AGID?</h3>
         <div class="answers" id="answers"></div>
         <div class="quiz-feedback" id="feedback" aria-live="polite"></div>
-        <div class="quiz-controls"><button class="btn btn-ghost" style="color:var(--ink);border-color:var(--line)"
-            id="restartBtn">Ricomincia</button><button class="btn btn-blue" id="nextBtn" disabled="">Conferma
+        <div class="quiz-controls"><button type="button" class="btn btn-ghost" style="color:var(--ink);border-color:var(--line)"
+            id="restartBtn">Ricomincia</button><button type="button" class="btn btn-blue" id="nextBtn" disabled>Conferma
             risposta</button></div>
-        <div id="finalResult" class="result" hidden=""></div>
+        <div id="finalResult" class="result" hidden></div>
       </div>
     </section>
 
     <section class="section" id="fonti">
       <div class="section-head">
         <div class="kicker">Per approfondire</div>
-        <h2>Fonti consultate</h2>
-        <p class="lead">I dati, le definizioni e gli approfondimenti tecnologici di questa pagina provengono dalle seguenti fonti:</p>
+        <h2>Fonti consultate e portali ufficiali</h2>
+        <p class="lead">I dati, le definizioni e gli approfondimenti tecnologici di questa pagina provengono dai portali istituzionali e dalle ricerche citate:</p>
       </div>
       <div class="sources">
-        <a class="source" href="https://www.agid.gov.it/" target="_blank" rel="noopener"><strong>AGID ↗</strong><small>Definizione di identità digitale e strumenti ufficiali (SPID, CIE, CNS).</small></a>
+        <a class="source" href="https://www.spid.gov.it/cos-e-spid/" target="_blank" rel="noopener"><strong>SPID.gov.it ↗</strong><small>Portale ufficiale: che cos'è SPID e come funziona.</small></a>
+        <a class="source" href="https://www.agid.gov.it/it/piattaforme/spid.html" target="_blank"
+          rel="noopener"><strong>AgID · Piattaforma SPID ↗</strong><small>Definizione ufficiale di identità digitale, SPID, CIE e CNS.</small></a>
+        <a class="source" href="https://www.cartaidentita.interno.gov.it/info-utili/identificazione-digitale/"
+          target="_blank" rel="noopener"><strong>Carta d'Identità Elettronica ↗</strong><small>Ministero dell'Interno: identificazione digitale e microchip CIE.</small></a>
+        <a class="source" href="https://www.agid.gov.it/it/domande-frequenti/spid" target="_blank"
+          rel="noopener"><strong>FAQ AgID ↗</strong><small>Domande frequenti e livelli di sicurezza riconosciuti in UE.</small></a>
         <a class="source" href="https://www.osservatori.net/" target="_blank"
           rel="noopener"><strong>Osservatori.net (Politecnico di Milano) ↗</strong><small>Dati marzo-aprile 2026 su SPID (42,6M), CIE (53,6M), App IO e IT Wallet.</small></a>
-        <a class="source" href="https://www.intesa.it/"
-          target="_blank" rel="noopener"><strong>Intesa.net ↗</strong><small>Differenze tra CIE e SPID, microchip, identity provider e Level of Assurance UE.</small></a>
-        <a class="source" href="https://www.namiral.com/" target="_blank"
-          rel="noopener"><strong>Namiral.com ↗</strong><small>Integrazione nei sistemi delle PA, risparmio risorse e tutela privacy.</small></a>
         <a class="source" href="https://www.forumpa.it/" target="_blank"
-          rel="noopener"><strong>ForumPA.it ↗</strong><small>Obiettivo PNRR 2026 (70% popolazione), GDPR, sistemi IAM, AI, ML e blockchain.</small></a>
+          rel="noopener"><strong>ForumPA · Intesa · Namiral ↗</strong><small>Obiettivo PNRR 2026 (70%), GDPR, sistemi IAM, AI, ML e blockchain.</small></a>
       </div>
     </section>
   </main>
